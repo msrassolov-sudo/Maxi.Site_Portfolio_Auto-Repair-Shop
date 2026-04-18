@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>СТО ТехСервис</title>
+
+<style>
+:root{
+  --accent:#1f6bff;
+  --border:#e6e6e6;
+  --text:#222;
+  --muted:#666;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f4f6f9;
+  color:var(--text);
+}
+
+.wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+.top{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.topInner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 0;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.logo img{height:60px;}
+
+.nav{
+  display:flex;
+  gap:15px;
+}
+
+.nav a{
+  text-decoration:none;
+  font-size:14px;
+  color:var(--text);
+  padding:8px 12px;
+  border-radius:6px;
+}
+
+.nav a:hover{
+  background:#f0f0f0;
+}
+
+.contactButtons{
+  display:flex;
+  gap:8px;
+}
+
+.btn{
+  padding:9px 14px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  color:#fff;
+  transition:.2s;
+}
+
+.call{background:#1f6bff;}
+.viber{background:#7360f2;}
+.telegram{background:#2aabee;}
+
+.btn:hover{opacity:.85}
+
+/* HERO */
+header{
+  background:#fff;
+  padding:50px 0;
+  text-align:center;
+  border-bottom:1px solid var(--border);
+}
+
+header h1{margin:0;font-size:34px;}
+header p{margin-top:15px;color:var(--muted);}
+
+/* SERVICES */
+.service{
+  background:#fff;
+  margin:30px 0;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 3px 15px rgba(0,0,0,.05);
+}
+
+.serviceGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+
+.service img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.content{
+  padding:30px;
+}
+
+.content h2{margin-top:0;}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid var(--border);
+}
+
+.price{
+  text-align:right;
+  font-weight:bold;
+}
+
+.actions{
+  margin-top:20px;
+}
+
+.actions .btn{
+  background:var(--accent);
+}
+
+/* FOOTER */
+footer{
+  background:#fff;
+  border-top:1px solid var(--border);
+  padding:40px 0;
+  margin-top:40px;
+}
+
+.footerGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:20px;
+}
+
+footer h3{margin-top:0;}
+footer p{color:var(--muted);margin:6px 0;}
+
+.copy{
+  margin-top:30px;
+  text-align:center;
+  color:#999;
+  font-size:13px;
+}
+
+@media(max-width:900px){
+  .serviceGrid{grid-template-columns:1fr;}
+  .nav{display:none;}
+  .footerGrid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+  <div class="wrap topInner">
+    <div class="logo">
+      <img src="image/Baner.png" alt="СТО ТехСервис">
+    </div>
+
+    <div class="nav">
+      <a href="#engine">Двигатель</a>
+      <a href="#suspension">Подвеска</a>
+      <a href="#electric">Автоэлектрик</a>
+      <a href="#sound">Автозвук</a>
+      <a href="#diag">Диагностика</a>
+    </div>
+
+    <div class="contactButtons">
+      <a href="tel:+380670001234" class="btn call">Позвонить</a>
+      <a href="viber://chat?number=%2B380670001234" class="btn viber">Viber</a>
+      <a href="https://t.me/sto_service" class="btn telegram" target="_blank">Telegram</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <h1>Профессиональный ремонт автомобилей</h1>
+    <p>Двигатель • Подвеска • Электрика • Автозвук • Компьютерная диагностика</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ДВИГАТЕЛЬ -->
+<section class="service" id="engine">
+<div class="serviceGrid">
+<img src="image/Motor_Mechanic.jpg" alt="">
+<div class="content">
+<h2>Ремонт двигателя</h2>
+<table>
+<tr><td>Диагностика двигателя</td><td class="price">от 300 грн</td></tr>
+<tr><td>Замена масла</td><td class="price">от 250 грн</td></tr>
+<tr><td>Замена ГРМ</td><td class="price">от 1200 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<!-- ПОДВЕСКА -->
+<section class="service" id="suspension">
+<div class="serviceGrid">
+<img src="image/car_suspension.jpg" alt="">
+<div class="content">
+<h2>Ремонт подвески</h2>
+<table>
+<tr><td>Диагностика подвески</td><td class="price">от 250 грн</td></tr>
+<tr><td>Замена амортизатора</td><td class="price">от 700 грн</td></tr>
+<tr><td>Замена шаровой</td><td class="price">от 450 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<!-- АВТОЭЛЕКТРИК -->
+<section class="service" id="electric">
+<div class="serviceGrid">
+<img src="image/car_elektric.jpg" alt="">
+<div class="content">
+<h2>Автоэлектрик</h2>
+<table>
+<tr><td>Диагностика</td><td class="price">от 350 грн</td></tr>
+<tr><td>Поиск утечки</td><td class="price">от 400 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<!-- АВТОЗВУК -->
+<section class="service" id="sound">
+<div class="serviceGrid">
+<img src="image/avtozvuk.jpg" alt="">
+<div class="content">
+<h2>Установка автозвука</h2>
+<table>
+<tr><td>Установка магнитолы</td><td class="price">от 500 грн</td></tr>
+<tr><td>Установка динамиков</td><td class="price">от 600 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<!-- ДИАГНОСТИКА -->
+<section class="service" id="diag">
+<div class="serviceGrid">
+<img src="image/PC_Diagnostic.png" alt="">
+<div class="content">
+<h2>Компьютерная диагностика</h2>
+<table>
+<tr><td>Считывание ошибок</td><td class="price">от 250 грн</td></tr>
+<tr><td>Сброс ошибок</td><td class="price">от 150 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="footerGrid">
+<div>
+<h3>Контакты</h3>
+<p>Телефон: +38 (067) 000-12-34</p>
+<p>Viber: +38 (067) 000-12-34</p>
+<p>Telegram: @sto_service</p>
+</div>
+<div>
+<h3>Адрес</h3>
+<p>г. Киев</p>
+<p>ул. Автосервисная, 15</p>
+</div>
+<div>
+<h3>График работы</h3>
+<p>Пн–Сб: 09:00 – 18:00</p>
+<p>Воскресенье: выходной</p>
+</div>
+</div>
+<div class="copy">
+© 2026 СТО ТехСервис
+</div>
+</div>
+</footer>
+
+</body>
+</html>
